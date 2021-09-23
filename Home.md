@@ -78,4 +78,4 @@ Then, set a custom Extra value on the Campaign with a key of `judo-experience`. 
 
 ## Sample Project
 
-In this repository, there is a `sample` directory that contains an example Android STudio project using the Judo-Braze integration module, useful for both reference and testing purposes.
+In this repository, there is a `sample` directory that contains an example Android app project using the Judo-Braze integration module, useful for both reference and testing purposes.
