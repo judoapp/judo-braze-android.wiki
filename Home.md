@@ -4,7 +4,7 @@ You can use this library to facilitate integrating Judo with Braze, automaticall
 
 ## Installation
 
-Ensure that you have both the [Judo](https://github.com/judoapp/judo-android/wiki) and [Braze](https://www.braze.com/docs/developer_guide/platform_integration_guides/ios/initial_sdk_setup/overview/) SDKs fully integrated and working before you continue.
+Ensure that you have both the [Judo](https://github.com/judoapp/judo-android/wiki) and [Braze](https://www.braze.com/docs/developer_guide/platform_integration_guides/android/initial_sdk_setup/android_sdk_integration/) SDKs fully integrated and working before you continue.
 
 To add the dependency to your project's `build.gradle`. First, add this GitHub repository as a Maven-format repository:
 
