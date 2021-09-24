@@ -70,11 +70,33 @@ BrazeInAppMessageManager.getInstance().setCustomInAppMessageManagerListener(
 
 ## In-App Message Usage
 
-Create a Braze IAM Campaign in the Braze web UI of the HTML Custom View type. While any of the Message Types should work, we suggest using the Custom Code type. You'll then need to populate the content of the Message with the minimum that Braze requires; note that this will not be shown on to the user, but Braze expects to use its own UI and so requires to provide some content.
+Create a Braze IAM Campaign in the Braze web UI of the HTML Custom View type. Advance through each the below steps by clicking the "Forward" button in the bar at the very bottom of the display.
 
-With the Custom Code type, use the following HTML snippet: `<a href="appboy://close">X</a>`.
+### Creating an IAM Campaign
 
-Then, set a custom Extra value on the Campaign with a key of `judo-experience`. Provide the URL of the Judo Experience you'd like to show here.
+![Braze Create Campaign Menu](images/braze-create-campaign-menu.png)
+
+### Selecting "Custom Code" Message Type
+
+While any of the Message Types should work, we suggest using the Custom Code type. You'll then need to populate the content of the Message with the minimum that Braze requires; note that this will not be shown on to the user, but Braze expects to use its own UI and so requires us to provide some content.
+
+
+![Braze Custom Code Campaign](images/braze-campaign-select-custom-type.png)
+
+
+With the Custom Code type, use the following minimal HTML snippet to satisfy the form validation: `<a href="appboy://close">X</a>`.
+
+![Braze HTML Snippet](images/braze-html-boilerplate.png)
+
+### Setting the `judo-experience` Extra
+
+Then, set a custom Extra value on the Campaign with a key of `judo-experience`. Provide the URL of the Judo Experience you'd like to show here. This is what the Judo-Braze Integration Library will detect in the handler and use to inject your Judo Experience in lieu of the standard Braze IAM UI.
+
+![Braze Campaign Extras Configuration](images/braze-campaign-extras-judo-experience.png)
+
+### Finishing the Campaign
+
+You will need to complete the campaign, namely setting up a trigger for the Campaign and selecting users via Segments in the Delivery and Target User sections respectively. This is out of scope of this document, so please see [Braze's Creating an In-App Message Guide](https://www.braze.com/docs/user_guide/message_building_by_channel/in-app_messages/create/#step-1-specify-delivery-platforms).
 
 ## Sample Project
 
